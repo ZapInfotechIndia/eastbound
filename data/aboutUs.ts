@@ -89,15 +89,7 @@ export const leaders: PersonProfile[] = [
 
 export const team: PersonProfile[] = [
 
-   {
-    name: "Swati Chandra",
-    role: "Vice President, Sales and Operations",
-    location: "Gurgaon, India",
-    image: "/images/team/Swati_circular.jpg",
-    biography: [
-      "Swati Chandra is part of Eastbound Group’s team in Gurgaon, contributing to the company’s strategy in India and globally. An enthusiastic traveller herself, she brings that same spirit of discovery to her work, guided by a simple philosophy: smile, and spread smiles to others.",
-    ],
-  },
+   
   {
     name: "Reshma Naqvi",
     role: "Vice President, Sales - America & Canada",
@@ -105,6 +97,16 @@ export const team: PersonProfile[] = [
     image: "/images/team/Reshma_circular.jpg",
     biography: [
       "Reshma Naqvi drives business development at Eastbound Group, working with partners around the world to bring discerning travellers to India. She first built Eastbound's luxury segment across Germany and the USA. Earlier in her career she held sales and operations roles at Cox &amp; Kings and TWX. Known for her drive and her love of exploring new places, Reshma is passionate about the experiential journeys today&#39;s travellers look for.",
+    ],
+  },
+
+  {
+    name: "Swati Chandra",
+    role: "Vice President, Sales and Operations",
+    location: "Gurgaon, India",
+    image: "/images/team/Swati_circular.jpg",
+    biography: [
+      "Swati Chandra is part of Eastbound Group’s team in Gurgaon, contributing to the company’s strategy in India and globally. An enthusiastic traveller herself, she brings that same spirit of discovery to her work, guided by a simple philosophy: smile, and spread smiles to others.",
     ],
   },
 
@@ -117,6 +119,17 @@ export const team: PersonProfile[] = [
       "Reshma Naqvi drives business development at Eastbound Group, working with partners around the world to bring discerning travellers to India. She first built Eastbound's luxury segment across Germany and the USA. Earlier in her career she held sales and operations roles at Cox &amp; Kings and TWX. Known for her drive and her love of exploring new places, Reshma is passionate about the experiential journeys today&#39;s travellers look for.",
     ],
   },
+
+   {
+    name: "Gurmeet Singh",
+    role: "IT Head",
+    location: "India",
+    image: "/images/team/Gurmeet_Singh.jpeg",
+    biography: [
+      " ",
+    ],
+  },
+
 
   {
     name: "Shantanu S. Mehta",
@@ -147,19 +160,20 @@ export const team: PersonProfile[] = [
       "",
     ],
   },
+
+   {
+    name: "Rajesh Kumar",
+    role: "Deputy General Manager Sales and Operations",
+    location: "India",
+    image: "/images/team/Rajesh_Kumar.jpg",
+    biography: [
+      "",
+    ],
+  },
   
  
   
-  {
-    name: "Shikha Mishra",
-    role: "Senior Consultant - PR, Communications & Social Media",
-    location: "India",
-    image: "/images/team/Shikha_Mishra_circle_format.jpg",
-    biography: [
-      "Shikha Mishra shapes how Eastbound Group tells its story. A journalist turned communications strategist, she began her career writing and editing food, fashion, travel, arts and lifestyle coverage for publications including Hindustan Times, The Times of India, The Indian Express and Asian Age. She later worked with India West in California and with Gulf News and ITP in Dubai.",
-      "A podcaster and social media influencer, she channels her content skills into public relations and has led media, influencer and marketing mandates for some of the world’s best-known tourism and technology brands. At Eastbound, she leads brand, PR, reputation and social media, and works closely with the founder’s office on thought leadership and building the Eastbound brand.",
-    ],
-  },
+ 
 
   {
     name: "Jessica Herring",
@@ -245,15 +259,27 @@ export const team: PersonProfile[] = [
     ],
   },
 
-  // {
-  //   name: "Rajesh Kumar",
-  //   role: "Deputy General Manager Sales and Operations",
-  //   location: "India",
-  //   image: "/images/team/Rajesh_Kumar.jpg",
-  //   biography: [
-  //     "",
-  //   ],
-  // },
+  {
+    name: "Yasser Meer Ali",
+    role: "Associate Director, MICE & Leisure",
+    location: "UAE",
+    image: "/images/team/Yasser_Meer_Ali.png",
+    biography: [
+      "",
+    ],
+  },
+
+  {
+    name: "Shobhit Kumar Tiwari",
+    role: "Head of Finance",
+    location: "India",
+    image: "/images/team/Shobhit_Kumar_Tiwari.jpg",
+    biography: [
+      "",
+    ],
+  },
+
+ 
 
   {
     name: "Ratnesh Pandey",
@@ -265,11 +291,31 @@ export const team: PersonProfile[] = [
     ],
   },
 
+  {
+    name: "Manish Kumar Singh",
+    role: "Senior Manager, Accounts & Finance",
+    location: "India",
+    image: "/images/team/Manish_Kumar_Singh.jpg",
+    biography: [
+      "",
+    ],
+  },
+
    {
     name: "Sachin Kr. Gupta",
     role: "Manager Operations",
     location: "India",
     image: "/images/team/Sachin_Kr_Gupta.jpg",
+    biography: [
+      "",
+    ],
+  },
+
+  {
+    name: "Dilip Bajpayee",
+    role: "Manger, Operations",
+    location: "India",
+    image: "/images/team/Dilip_Bajpayee.jpeg",
     biography: [
       "",
     ],
@@ -295,15 +341,7 @@ export const team: PersonProfile[] = [
     ],
   },
 
-  //  {
-  //   name: "Manish Kumar Singh",
-  //   role: "Manager Finance",
-  //   location: "India",
-  //   image: "/images/team/Manish_Kumar_Singh.jpg",
-  //   biography: [
-  //     "",
-  //   ],
-  // },
+   
 
    {
     name: "Jayanta Kundu",
@@ -345,15 +383,18 @@ export const team: PersonProfile[] = [
     ],
   },
 
-  //  {
-  //   name: "Dilip Bajpayee",
-  //   role: "Manger, Operations",
-  //   location: "India",
-  //   image: "/images/team/Dilip_Bajpayee.jpg",
-  //   biography: [
-  //     "",
-  //   ],
-  // },
+   {
+    name: "Shikha Mishra",
+    role: "Senior Consultant - PR, Communications & Social Media",
+    location: "India",
+    image: "/images/team/Shikha_Mishra_circle_format.jpg",
+    biography: [
+      "Shikha Mishra shapes how Eastbound Group tells its story. A journalist turned communications strategist, she began her career writing and editing food, fashion, travel, arts and lifestyle coverage for publications including Hindustan Times, The Times of India, The Indian Express and Asian Age. She later worked with India West in California and with Gulf News and ITP in Dubai.",
+      "A podcaster and social media influencer, she channels her content skills into public relations and has led media, influencer and marketing mandates for some of the world’s best-known tourism and technology brands. At Eastbound, she leads brand, PR, reputation and social media, and works closely with the founder’s office on thought leadership and building the Eastbound brand.",
+    ],
+  },
+
+   
 
   // {
   //   name: "Deepshika Rai",

@@ -332,9 +332,9 @@ const AboutUs = () => {
 
                               <div className="" />
 
-                              <div className="relative z-10 aspect-[4/5] overflow-hidden bg-white">
+                              <div className="relative ">
                                 {member.image ? (
-                                  <Portrait
+                                  <TeamPortrait
                                     name={member.name}
                                     image={member.image}
                                     teamMember={true}
@@ -453,5 +453,36 @@ function Portrait({
     </div>
   );
 }
+
+
+function TeamPortrait({
+  name,
+  image,
+  teamMember = false,
+}: {
+  name: string;
+  image?: string;
+  teamMember?: boolean;
+}) {
+  if (!image) {
+    return null;
+  }
+
+  return (
+   <div className="overflow-hidden">
+  <div className="flex items-center justify-center">
+    <div className="w-[150px] h-[150px] rounded-full border-2 border-[#d2232a] overflow-hidden">
+      <img
+        src={image}
+        alt={`Portrait of ${name}`}
+        className="w-full h-full object-center"
+        loading="lazy"
+      />
+    </div>
+  </div>
+</div>
+  );
+}
+
 
 export default AboutUs;
