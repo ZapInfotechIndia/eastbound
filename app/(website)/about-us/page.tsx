@@ -475,7 +475,7 @@ function TeamPortrait({
       <img
         src={image}
         alt={`Portrait of ${name}`}
-        className="w-full h-full object-center"
+        className="w-full h-full object-center object-cover"
         loading="lazy"
       />
     </div>
