@@ -64,65 +64,26 @@ const AboutUs = () => {
       <main className="bg-background text-foreground overflow-hidden">
         {/* subhero */}
         <section
-          className="relative overflow-hidden bg-blue-dark pt-36 pb-20 text-white md:pt-44 md:pb-28"
-          style={{
-            backgroundImage:
-              "linear-gradient(rgba(10, 20, 55, 0.78), rgba(10, 20, 55, 0.78)), url('/images/about-us/about-bg.jpg')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
+          className="about-hero relative overflow-hidden bg-blue-dark text-white"
+          
         >
-          <div className="container grid gap-12 lg:grid-cols-12 lg:gap-16">
-            <Reveal className="lg:col-span-7">
-              <div className="mb-7 flex items-center gap-4">
-                <span className="bg-accent h-px w-12" />
-                <span className="text-primary-foreground/70 text-[0.72rem] tracking-[0.32em] uppercase">
+          <div className="container mx-auto grid grid-cols-1 gap-8 px-5 sm:gap-10 sm:px-6 lg:grid-cols-12 lg:gap-16">
+            <Reveal className="min-w-0 lg:col-span-7">
+              <div className="mb-5 flex items-center gap-3 sm:mb-7 sm:gap-4">
+                <span className="bg-accent h-px w-8 shrink-0 sm:w-12" />
+                <span className="text-primary-foreground/70 text-[0.65rem] tracking-[0.2em] uppercase sm:text-[0.72rem] sm:tracking-[0.32em]">
                   {aboutUsHero.eyebrow}
                 </span>
               </div>
-              <h1 className="font-serif text-4xl leading-[1.04] tracking-tight md:text-5xl lg:text-[3.9rem]">
+
+              <h1 className="font-serif text-3xl leading-tight tracking-tight break-words sm:text-4xl sm:leading-[1.08] md:text-5xl lg:text-[3.9rem] lg:leading-[1.04]">
                 {aboutUsHero.title}
               </h1>
-              <p className="text-primary-foreground/70 mt-8 max-w-xl leading-relaxed font-light">
+
+              <p className="text-primary-foreground/80 mt-5 max-w-xl text-sm leading-relaxed font-light sm:mt-8 sm:text-base">
                 {aboutUsHero.introduction}
               </p>
             </Reveal>
-
-            {/* <Reveal
-              delay={120}
-              className="self-end lg:col-span-4 lg:col-start-9"
-            >
-              <dl className="space-y-8 border-l border-white/15 pl-8">
-                <div>
-                  <dt className="text-primary-foreground/50 text-[0.65rem] tracking-[0.3em] uppercase">
-                    Email
-                  </dt>
-                  <dd className="mt-2 font-serif text-xl">
-                    <a
-                      href={`mailto:${site.email}`}
-                      className="hover:text-accent transition-colors"
-                    >
-                      {site.email}
-                    </a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-primary-foreground/50 text-[0.65rem] tracking-[0.3em] uppercase">
-                    Telephone
-                  </dt>
-                  <dd className="mt-2 font-serif text-xl">{site.phone}</dd>
-                </div>
-                <div>
-                  <dt className="text-primary-foreground/50 text-[0.65rem] tracking-[0.3em] uppercase">
-                    Reach
-                  </dt>
-                  <dd className="text-primary-foreground/70 mt-2 text-sm font-light">
-                    India • Nepal • Bhutan • Sri Lanka • UAE
-                  </dd>
-                </div>
-              </dl>
-            </Reveal> */}
           </div>
         </section>
 

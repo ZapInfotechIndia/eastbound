@@ -43,7 +43,7 @@
   --color-blue-dark: var(--blue-dark);
   --color-blue-light: var(--blue-light);
   --font-sans: var(--font-montserrat);
- --font-serif: var(--font-montserrat);
+  --font-serif: var(--font-montserrat);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -141,6 +141,32 @@ body {
   color: var(--blue-light);
 }
 
+.about-hero {
+  background-image:
+    linear-gradient(rgba(10, 20, 55, 0.78), rgba(10, 20, 55, 0.78)),
+    url("/images/about-us/about-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 9rem;
+  padding-bottom: 5rem;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .about-hero {
+    background-size: 100% auto;
+    background-position: top;
+    padding-top: 65px;
+    padding-bottom: 10px;
+  }
+  .about-hero h1{
+    font-size:18px;
+  }
+   .about-hero p{
+    font-size:12px;
+  }
+}
 
 
 
