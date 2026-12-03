@@ -471,7 +471,7 @@ function TeamPortrait({
   return (
    <div className="overflow-hidden">
   <div className="flex items-center justify-center">
-    <div className="w-[150px] h-[150px] rounded-full border-2 border-[#d2232a] overflow-hidden">
+    <div className="w-[180px] h-[180px] rounded-full border-2 border-[#d2232a] overflow-hidden">
       <img
         src={image}
         alt={`Portrait of ${name}`}
