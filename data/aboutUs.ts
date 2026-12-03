@@ -103,7 +103,7 @@ export const team: PersonProfile[] = [
   {
     name: "Swati Chandra",
     role: "Vice President, Sales and Operations",
-    location: "Gurgaon, India",
+    location: "India",
     image: "/images/team/Swati_circular.jpg",
     biography: [
       "Swati Chandra is part of Eastbound Group’s team in Gurgaon, contributing to the company’s strategy in India and globally. An enthusiastic traveller herself, she brings that same spirit of discovery to her work, guided by a simple philosophy: smile, and spread smiles to others.",

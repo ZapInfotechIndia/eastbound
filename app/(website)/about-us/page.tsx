@@ -63,7 +63,16 @@ const AboutUs = () => {
     <div>
       <main className="bg-background text-foreground overflow-hidden">
         {/* subhero */}
-        <section className="bg-blue-dark pt-36 pb-20 text-white md:pt-44 md:pb-28">
+        <section
+          className="relative overflow-hidden bg-blue-dark pt-36 pb-20 text-white md:pt-44 md:pb-28"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(10, 20, 55, 0.78), rgba(10, 20, 55, 0.78)), url('/images/about-us/about-bg.jpg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
           <div className="container grid gap-12 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-7">
               <div className="mb-7 flex items-center gap-4">
