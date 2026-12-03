@@ -40,22 +40,22 @@ const AboutUs = () => {
 
 
   const groupedTeam = team.reduce<
-  Record<string, (typeof team)[number][]>
->((groups, member) => {
-  const country = member.location?.trim() || "Other";
+    Record<string, (typeof team)[number][]>
+  >((groups, member) => {
+    const country = member.location?.trim() || "Other";
 
-  if (!groups[country]) {
-    groups[country] = [];
-  }
+    if (!groups[country]) {
+      groups[country] = [];
+    }
 
-  groups[country].push(member);
+    groups[country].push(member);
 
-  return groups;
-}, {});
+    return groups;
+  }, {});
 
-  
 
-  
+
+
 
 
 
@@ -438,8 +438,8 @@ function Portrait({
           src={image}
           alt={`Portrait of ${name}`}
           className={`${teamMember
-              ? "w-[150px] h-[150px]  object-contain  object-right "
-              : "w-[300px] h-[300px]  object-contain object-right"
+            ? "w-[150px] h-[150px]  object-contain  object-right "
+            : "w-[300px] h-[300px]  object-contain object-right"
             } transition-transform duration-[1200ms]`}
           loading="lazy"
         />
@@ -469,18 +469,18 @@ function TeamPortrait({
   }
 
   return (
-   <div className="overflow-hidden">
-  <div className="flex items-center justify-center">
-    <div className="w-[150px] h-[150px] rounded-full border-2 border-[#d2232a] overflow-hidden">
-      <img
-        src={image}
-        alt={`Portrait of ${name}`}
-        className="w-full h-full object-center object-cover"
-        loading="lazy"
-      />
+    <div className="overflow-hidden">
+      <div className="flex items-center justify-center">
+        <div className="h-[150px]  overflow-hidden">
+          <img
+            src={image}
+            alt={`Portrait of ${name}`}
+            className="w-full h-full object-center "
+            loading="lazy"
+          />
+        </div>
+      </div>
     </div>
-  </div>
-</div>
   );
 }
 
