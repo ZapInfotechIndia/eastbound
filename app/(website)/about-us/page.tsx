@@ -65,7 +65,7 @@ const AboutUs = () => {
         {/* subhero */}
         <section
           className="about-hero relative overflow-hidden bg-blue-dark text-white"
-          
+
         >
           <div className="container mx-auto grid grid-cols-1 gap-8 px-5 sm:gap-10 sm:px-6 lg:grid-cols-12 lg:gap-16">
             <Reveal className="min-w-0 lg:col-span-7">
@@ -308,7 +308,7 @@ const AboutUs = () => {
                                     name={member.name}
                                     image={member.image}
                                     teamMember={true}
-
+                                    height={member.height ?? false}
                                   />
                                 ) : (
                                   <div className="h-full w-full bg-[#e9e7e4]" />
@@ -407,10 +407,7 @@ function Portrait({
         <img
           src={image}
           alt={`Portrait of ${name}`}
-          className={`${teamMember
-            ? "w-[150px] h-[150px]  object-contain  object-right "
-            : "w-[300px] h-[300px]  object-contain object-right"
-            } transition-transform duration-[1200ms]`}
+          className=" w-[300px] h-[300px]  object-contain object-right transition-transform duration-[1200ms]"
           loading="lazy"
         />
 
@@ -429,10 +426,12 @@ function TeamPortrait({
   name,
   image,
   teamMember = false,
+  height = false,
 }: {
   name: string;
   image?: string;
   teamMember?: boolean;
+  height?: boolean;
 }) {
   if (!image) {
     return null;
@@ -441,14 +440,17 @@ function TeamPortrait({
   return (
     <div className="overflow-hidden">
       <div className="flex items-center justify-center">
-        <div className="h-[150px]  overflow-hidden ">
+
+        <div className={`overflow-hidden ${height ? "aspect-[3/2]" : ""}`}>
           <img
             src={image}
             alt={`Portrait of ${name}`}
-            className="w-full h-full object-center "
+            className={`block w-full h-full ${height ? "object-contain" : "object-cover"
+              } object-center`}
             loading="lazy"
           />
         </div>
+
       </div>
     </div>
   );

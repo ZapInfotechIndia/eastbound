@@ -4,6 +4,7 @@ export type PersonProfile = {
   location?: string;
   image?: string;
   biography: string[];
+  height?: boolean;
 };
 
 export const aboutUsHero = {
@@ -179,6 +180,7 @@ export const team: PersonProfile[] = [
     name: "Jessica Herring",
     role: "Vice President Sales - USA and Canada",
     location: "USA",
+     height: true,
     image: "/images/team/Jessica_Herring.jpeg",
     biography: [
       "",
@@ -189,6 +191,7 @@ export const team: PersonProfile[] = [
     name: "Emma Lenanton",
     role: "Independent Representative - UK Leisure",
     location: "UK",
+     height: true,
     image: "/images/team/Emma_Lenanton.jpg",
     biography: [
       "",
@@ -199,6 +202,7 @@ export const team: PersonProfile[] = [
     name: "David Marks",
     role: "Independent Representative - UK MICE",
     location: "UK",
+     height: true,
     image: "/images/team/David_Marks.jpeg",
     biography: [
       "",
@@ -210,6 +214,7 @@ export const team: PersonProfile[] = [
     name: "Ethel Anne",
     role: "Independent Representative - Philippines",
     location: "Philippines",
+     height: true,
     image: "/images/team/Ethel_Anne.jpeg",
     biography: [
       "",
@@ -220,6 +225,7 @@ export const team: PersonProfile[] = [
     name: "Jordi Dosta",
     role: "Independent Representative - Eastern and Western Europe",
     location: "Europe",
+     height: true,
     image: "/images/team/Jordi_Dosta.jpeg",
     biography: [
       "",
@@ -230,6 +236,7 @@ export const team: PersonProfile[] = [
     name: "Natalia Korman",
     role: "Latin America Sales Representative",
     location: "Latin America",
+     height: true,
     image: "/images/team/Natalia_Korman.jpeg",
     biography: [
       "",
@@ -254,6 +261,7 @@ export const team: PersonProfile[] = [
     role: "Director of Sales",
     location: "UAE",
     image: "/images/team/David_Singh.png",
+     height: true,
     biography: [
       "",
     ],
@@ -263,6 +271,7 @@ export const team: PersonProfile[] = [
     name: "Yasser Meer Ali",
     role: "Associate Director, MICE & Leisure",
     location: "UAE",
+     height: true,
     image: "/images/team/Yasser_Meer_Ali.png",
     biography: [
       "",
@@ -273,6 +282,7 @@ export const team: PersonProfile[] = [
     name: "Shobhit Kumar Tiwari",
     role: "Head of Finance",
     location: "India",
+     height: true,
     image: "/images/team/Shobhit_Kumar_Tiwari.jpg",
     biography: [
       "",
@@ -315,6 +325,7 @@ export const team: PersonProfile[] = [
     name: "Dilip Bajpayee",
     role: "Manger, Operations",
     location: "India",
+     height: true,
     image: "/images/team/Dilip_Bajpayee.jpeg",
     biography: [
       "",
@@ -411,6 +422,7 @@ export const team: PersonProfile[] = [
     name: "Rajshri Nepal",
     role: "Executive Director, Nepal",
     location: "Nepal",
+     height: true,
     image: "/images/team/Rajshri_Nepal.jpeg",
     biography: [
       "",
@@ -421,6 +433,7 @@ export const team: PersonProfile[] = [
     name: "Bijay Nepal",
     role: "CEO",
     location: "Nepal",
+     height: true,
     image: "/images/team/Bijay_Nepal.jpeg",
     biography: [
       "",
@@ -431,6 +444,7 @@ export const team: PersonProfile[] = [
     name: "Ranjit Temang",
     role: "COO",
     location: "Bhutan",
+     height: true,
     image: "/images/team/Ranjit_Temang.jpeg",
     biography: [
       "",
