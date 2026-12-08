@@ -282,9 +282,9 @@ const AboutUs = () => {
 
                         <div className="h-px flex-1 bg-border" />
 
-                        <span className="text-[0.65rem] tracking-[0.16em] uppercase text-muted-foreground shrink-0">
+                        {/* <span className="text-[0.65rem] tracking-[0.16em] uppercase text-muted-foreground shrink-0">
                           {String(members.length).padStart(2, "0")} Members
-                        </span>
+                        </span> */}
                       </div>
                     </Reveal>
 
