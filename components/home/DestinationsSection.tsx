@@ -114,9 +114,9 @@ const DestinationsSection = () => {
                     className={`group border-blue-dark/10 flex w-full items-center justify-between gap-3 border-b px-4 py-4 text-left transition-colors duration-300 hover:cursor-pointer sm:px-5 sm:py-5 lg:border-r lg:border-b-0 lg:last:border-r-0 ${isActive ? "text-blue-dark bg-white" : "text-blue-dark/70"
                       }`}
                   >
-                    <span className="text-[10px] font-medium tracking-[0.24em] text-current/80 uppercase">
+                    {/* <span className="text-[10px] font-medium tracking-[0.24em] text-current/80 uppercase">
                       {destination.label}
-                    </span>
+                    </span> */}
                     <span
                       className={`font-serif text-2xl leading-none tracking-[-0.04em] transition-all duration-300 sm:text-3xl ${isActive
                           ? "text-primary italic"
@@ -153,8 +153,12 @@ const DestinationsSection = () => {
 
             <div className="bg-white p-7 shadow-[0_30px_60px_rgba(19,36,54,0.08)] sm:p-9 lg:flex lg:min-h-[480px] lg:flex-col lg:justify-between lg:p-10">
               <div>
-                <p className="text-primary text-[10px] font-medium tracking-[0.32em] uppercase">
+                {/* <p className="text-primary text-[10px] font-medium tracking-[0.32em] uppercase">
                   {activeDestination.label} · {activeDestination.region}
+                </p> */}
+
+                  <p className="text-primary text-[10px] font-medium tracking-[0.32em] uppercase">
+                  {activeDestination.region}
                 </p>
                 <h3 className="text-blue-dark mt-5 font-serif text-4xl leading-none tracking-[-0.04em] sm:text-5xl">
                   {activeDestination.name}
