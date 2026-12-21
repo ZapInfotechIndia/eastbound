@@ -438,7 +438,7 @@ function TeamPortrait({
   }
 
   return (
-    <div className="overflow-hidden ">
+    <div className="overflow-hidden 1 ">
       <div className="flex items-center justify-center">
 
         <div className={`overflow-hidden ${height ? "aspect-[3/2]" : ""}`}>
