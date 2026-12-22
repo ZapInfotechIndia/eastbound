@@ -7,9 +7,9 @@ import { Button } from "../ui/Button";
 import { MoveRight } from "lucide-react";
 
 const videoIDs = [
-  "9022vXqxureSKaBH7UZ00WYFRULLTuB8WbaVrOxSCFiD4",
-  "S2RRL3V75jl9QogjjtWZLcNpTJTVqy02laQa1FhLSixI",
-  "SZJLzywFHSO9irdzrbbzpw2PLgy9msG8nOMb02L2xQSc",
+  "video1",
+  "video2",
+  "video3",
 ];
 
 const Hero = () => {
@@ -36,12 +36,12 @@ const Hero = () => {
           loop
           playsInline
           preload="auto"
-          poster={`https://image.mux.com/${videoIDs[activeVideoIndex]}/thumbnail.webp?time=0`}
+          poster={`/videos/hero/${videoIDs[activeVideoIndex]}.webp`}
           className="h-full w-full object-cover object-center"
         >
           <source
-            src={`https://stream.mux.com/${videoIDs[activeVideoIndex]}.m3u8`}
-            type="application/x-mpegURL"
+            src={`/videos/hero/${videoIDs[activeVideoIndex]}.mp4`}
+            type="video/mp4"
           />
         </video>
       </div>
@@ -59,9 +59,8 @@ const Hero = () => {
                 key={index}
                 type="button"
                 aria-label={`Go to slide ${index + 1}`}
-                className={`h-2 w-2 rounded-full border border-white/70 transition-all duration-300 ${
-                  activeVideoIndex === index ? "bg-white" : "bg-white/35"
-                }`}
+                className={`h-2 w-2 rounded-full border border-white/70 transition-all duration-300 ${activeVideoIndex === index ? "bg-white" : "bg-white/35"
+                  }`}
                 onClick={() => setActiveVideoIndex(index)}
               />
             ))}
